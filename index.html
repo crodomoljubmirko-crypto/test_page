@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        header {
+            background-color: #111827;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #f1f5f9;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .hero {
+            padding: 100px 40px;
+            text-align: center;
+            background: linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.85)),
+                        url('https://images.unsplash.com/photo-1460472178825-e5240623afd5') no-repeat center center/cover;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background-color: #c9a227;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        section {
+            padding: 60px 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        footer {
+            background-color: #111827;
+            text-align: center;
+            padding: 30px;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+
+        .notice {
+            background-color: #7f1d1d;
+            padding: 15px;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="notice">
+    OVO JE FIKTIVNA TEST STRANICA. NEMA VEZE SA STVARNIM KOMPANIJAMA.
+</div>
+
+<header>
+    <h1>test</h1>
+    <nav>
+        <a href="#about">O nama</a>
+        <a href="#services">Usluge</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Private Capital • Strategic Advisory • Global Investments</h2>
+    <p>Diskretno i strateški savjetujemo privatne klijente u upravljanju kapitalom i dugoročnim investicijama.</p>
+    <a href="#contact" class="btn">Zatražite sastanak</a>
+</div>
+
+<section id="about">
+    <h3>O nama</h3>
+    <p>
+        test je fiktivna investicijsko-savjetodavna kuća
+        zamišljena kao primjer premium financijskog brenda.
+    </p>
+    <p>
+        Fokus: dugoročna stabilnost, kontrola rizika i diskrecija.
+    </p>
+</section>
+
+<section id="services">
+    <h3>Usluge</h3>
+    <div class="services">
+        <div class="card">
+            <h4>Upravljanje kapitalom</h4>
+            <p>Strukturiranje portfelja i diverzifikacija.</p>
+        </div>
+        <div class="card">
+            <h4>Investicijsko savjetovanje</h4>
+            <p>Strateške investicije i procjena vrijednosti.</p>
+        </div>
+        <div class="card">
+            <h4>Family Office</h4>
+            <p>Međugeneracijsko planiranje imovine.</p>
+        </div>
+        <div class="card">
+            <h4>Alternativne investicije</h4>
+            <p>Private equity i real estate projekti.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h3>Kontakt</h3>
+    <p>Email: </p>
+    <p>Telefon: </p>
+    <p>Adresa: </p>
+</section>
+
+<footer>
+    © 2026 test — Fiktivni primjer web stranice.
+</footer>
+
+</body>
+</html>
